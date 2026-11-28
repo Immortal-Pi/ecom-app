@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:8080/api/products/search?keyword=camera
+method: GET
+queryParams:
+  - key: keyword
+    value: camera
+    disabled: false
+    description: ""
+body:
+  type: json
+  content: ""
+order: 3000

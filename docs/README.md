@@ -6,14 +6,15 @@ Detailed documentation for the ecom-application. The high-level overview lives i
 
 | Doc | What it covers |
 |---|---|
-| [architecture.md](architecture.md) | Layers, request flow, package layout (current and target), rules between layers |
-| [controller.md](controller.md) | REST controller conventions and the current `UserController` |
-| [service.md](service.md) | Service-layer conventions and the current `UserService` |
-| [model.md](model.md) | Domain model (`User`) and JPA entity conventions |
-| [repository.md](repository.md) | Data-access layer with Spring Data JPA (**planned**) |
+| [architecture.md](architecture.md) | Layers, request flow, package layout, rules between layers |
+| [controller.md](controller.md) | REST controller conventions, `UserController` and `ProductController` |
+| [service.md](service.md) | Service-layer conventions, `UserService` and `ProductService` |
+| [dto.md](dto.md) | Request/response DTOs and how they map to entities |
+| [model.md](model.md) | JPA entities (`User`, `Address`, `Product`, `UserRole`) and entity conventions |
+| [repository.md](repository.md) | Data access with Spring Data JPA (`UserRepository`, `ProductRepository`) |
 | [api.md](api.md) | HTTP endpoint reference with request/response examples |
-| [configuration.md](configuration.md) | Stack, build, `application.properties`, database setup (**planned**) |
-| [testing.md](testing.md) | Current tests and the testing approach per layer |
+| [configuration.md](configuration.md) | Stack, build, `application.yaml`, H2 database setup |
+| [testing.md](testing.md) | Current tests, the Postman collection, and the testing approach per layer |
 
 ## Which doc to update when code changes
 
@@ -21,12 +22,13 @@ Detailed documentation for the ecom-application. The high-level overview lives i
 |---|---|
 | A `@RestController` class, or add/remove/rename an endpoint | [controller.md](controller.md), [api.md](api.md), endpoint table in [../README.md](../README.md) |
 | A `@Service` class | [service.md](service.md) |
-| A domain class / `@Entity`, its fields or relationships | [model.md](model.md) |
+| A request/response DTO | [dto.md](dto.md), plus the JSON examples in [api.md](api.md) |
+| An `@Entity`, its fields or relationships | [model.md](model.md) |
 | A Spring Data repository interface or custom query | [repository.md](repository.md) |
 | Packages, a new layer, or how layers call each other | [architecture.md](architecture.md), plus the overview in [../CLAUDE.md](../CLAUDE.md) and [../README.md](../README.md) |
-| `pom.xml` dependencies or plugins, `application.properties`, profiles | [configuration.md](configuration.md), plus the Stack line in [../CLAUDE.md](../CLAUDE.md) |
-| Tests or test tooling | [testing.md](testing.md) |
-| DTOs, exception handlers, security, validation (new areas) | Create a new `docs/<area>.md`, then link it here, in [../README.md](../README.md) and in [../CLAUDE.md](../CLAUDE.md) |
+| `pom.xml` dependencies or plugins, `application.yaml`, profiles | [configuration.md](configuration.md), plus the Stack line in [../CLAUDE.md](../CLAUDE.md) |
+| Tests, test tooling, or the Postman collection | [testing.md](testing.md) |
+| Exception handlers, security, validation (new areas) | Create a new `docs/<area>.md`, then link it here, in [../README.md](../README.md) and in [../CLAUDE.md](../CLAUDE.md) |
 
 ## How to update the docs
 

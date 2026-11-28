@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:8080/api/cart/items/1
+method: DELETE
+headers:
+  X-User-ID: "1"
+body:
+  type: json
+  content: "{\r\n    \"productId\":\"1\"\r\n}"
+order: 2000
