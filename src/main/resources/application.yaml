@@ -17,6 +17,33 @@ spring:
       hibernate:
         ddl-auto: create
 
-  logging:
-    level:
-      org.hibernate.orm.jdbc.bind: trace
+logging:
+  level:
+    org.hibernate.orm.jdbc.bind: trace
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: beans, health
+  endpoint:
+    health:
+      show-details: always
+    shutdown:
+      enabled: true
+  info:
+    env:
+      enabled: true
+
+  server:
+    shutdown: graceful
+
+
+info:
+  app:
+    name: MyNewApp
+    description: App built by immortal_pi
+    version: 1.0.0
+
+
+
