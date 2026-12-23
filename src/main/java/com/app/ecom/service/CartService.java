@@ -102,4 +102,10 @@ public class CartService {
         cartItemResponse.setUser(cartItem.getUser());
         return cartItemResponse;
     }
+
+    public void clearCart(String userId) {
+        userRepository.findById(Long.valueOf(userId)).ifPresent(user -> {
+            cartItemRepository.deleteByUser(user);
+        });
+    }
 }

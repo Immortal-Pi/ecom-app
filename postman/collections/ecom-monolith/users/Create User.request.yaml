@@ -3,29 +3,29 @@ url: http://localhost:8080/api/users
 method: POST
 body:
   type: json
-  content: " {\r
+  content: "{\r
 
-    \    \"firstName\": \"Arjun\",\r
+    \    \"firstName\": \"Neha\",\r
 
-    \    \"lastName\": \"Patel\",\r
+    \    \"lastName\": \"Bhat\",\r
 
-    \    \"email\": \"arjun.patel@example.com\",\r
+    \    \"email\": \"neha.bhat@example.com\",\r
 
-    \    \"phone\": \"4155550104\",\r
+    \    \"phone\": \"7205550115\",\r
 
     \    \"address\": {\r
 
-    \      \"street\": \"456 Pine Street\",\r
+    \      \"street\": \"963 Mountain View Road\",\r
 
-    \      \"city\": \"San Francisco\",\r
+    \      \"city\": \"Denver\",\r
 
-    \      \"state\": \"CA\",\r
+    \      \"state\": \"CO\",\r
 
     \      \"country\": \"USA\",\r
 
-    \      \"zipcode\": \"94102\"\r
+    \      \"zipcode\": \"80202\"\r
 
     \    }\r
 
-    \  }"
+    }"
 order: 1000

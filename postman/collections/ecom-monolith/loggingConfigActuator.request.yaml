@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/actuator/loggers/com.app.ecom
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"configuredLevel\": \"DEBUG\"\r
+
+    }"
+order: 5000
