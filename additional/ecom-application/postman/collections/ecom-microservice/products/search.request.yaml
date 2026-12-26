@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:8080/api/products/search?keyword=headphones
+method: GET
+queryParams:
+  - key: keyword
+    value: headphones
+    disabled: false
+    description: ""
+body:
+  type: json
+  content: ""
+order: 3000

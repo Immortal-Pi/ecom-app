@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8081/api/products
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Wireless Mouse\",\r
+
+    \    \"description\": \"Ergonomic wireless mouse with adjustable DPI.\",\r
+
+    \    \"price\": 29.99,\r
+
+    \    \"stockQuantity\": 120,\r
+
+    \    \"category\": \"Electronics\",\r
+
+    \    \"imageUrl\": \"https://example.com/images/mouse.jpg\",\r
+
+    \    \"active\": true\r
+
+    \  }"
+order: 1000

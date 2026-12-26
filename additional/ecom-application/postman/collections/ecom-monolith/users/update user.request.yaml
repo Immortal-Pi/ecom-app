@@ -1,0 +1,31 @@
+$kind: http-request
+url: http://localhost:8080/api/users/1
+method: PUT
+body:
+  type: json
+  content: " {\r
+
+    \    \"firstName\": \"Rahul\",\r
+
+    \    \"lastName\": \"Sharma\",\r
+
+    \    \"email\": \"rahul.sharma@example.com\",\r
+
+    \    \"phone\": \"2015550101\",\r
+
+    \    \"address\": {\r
+
+    \      \"street\": \"123 Maple Street\",\r
+
+    \      \"city\": \"Jersey City\",\r
+
+    \      \"state\": \"NJ\",\r
+
+    \      \"country\": \"USA\",\r
+
+    \      \"zipcode\": \"07307\"\r
+
+    \    }\r
+
+    \ }"
+order: 2000

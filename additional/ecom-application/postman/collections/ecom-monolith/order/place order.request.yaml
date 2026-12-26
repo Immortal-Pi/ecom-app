@@ -1,0 +1,6 @@
+$kind: http-request
+url: http://localhost:8080/api/orders
+method: POST
+headers:
+  X-User-ID: "2"
+order: 1000

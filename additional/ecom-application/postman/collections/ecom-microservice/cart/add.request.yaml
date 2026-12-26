@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8083/api/cart
+method: GET
+headers:
+  X-User-ID: "2"
+body:
+  type: json
+  content: "{\r
+
+    \    \"productId\":\"3\",\r
+
+    \    \"quantity\": 2\r
+
+    }"
+order: 1000
