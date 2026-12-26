@@ -1,0 +1,97 @@
+$kind: http-request
+url: http://localhost:8081/api/products
+method: GET
+body:
+  type: json
+  content: "// {\r
+
+    //     \"name\": \"Wireless Bluetooth Headphones\",\r
+
+    //     \"description\": \"Noise-cancelling wireless headphones with 30-hour battery life.\",\r
+
+    //     \"price\": 149.99,\r
+
+    //     \"stockQuantity\": 50,\r
+
+    //     \"category\": \"Electronics\",\r
+
+    //     \"imageUrl\": \"https://example.com/images/headphones.jpg\",\r
+
+    //     \"active\": true\r
+
+    \  \r
+
+    //   {\r
+
+    //     \"name\": \"Mechanical Gaming Keyboard\",\r
+
+    //     \"description\": \"RGB backlit mechanical keyboard with programmable keys.\",\r
+
+    //     \"price\": 89.99,\r
+
+    //     \"stockQuantity\": 75,\r
+
+    //     \"category\": \"Electronics\",\r
+
+    //     \"imageUrl\": \"https://example.com/images/keyboard.jpg\",\r
+
+    //     \"active\": true\r
+
+    \  \r
+
+    //   {\r
+
+    //     \"name\": \"Wireless Mouse\",\r
+
+    //     \"description\": \"Ergonomic wireless mouse with adjustable DPI.\",\r
+
+    //     \"price\": 29.99,\r
+
+    //     \"stockQuantity\": 120,\r
+
+    //     \"category\": \"Electronics\",\r
+
+    //     \"imageUrl\": \"https://example.com/images/mouse.jpg\",\r
+
+    //     \"active\": true\r
+
+    \  \r
+
+    //   {\r
+
+    //     \"name\": \"Men's Running Shoes\",\r
+
+    //     \"description\": \"Lightweight running shoes with breathable mesh.\",\r
+
+    //     \"price\": 79.99,\r
+
+    //     \"stockQuantity\": 40,\r
+
+    //     \"category\": \"Footwear\",\r
+
+    //     \"imageUrl\": \"https://example.com/images/running-shoes.jpg\",\r
+
+    //     \"active\": true\r
+
+    \  \r
+
+    \  {\r
+
+    \    \"name\": \"Cotton T-Shirt\",\r
+
+    \    \"description\": \"Premium cotton round-neck casual T-shirt.\",\r
+
+    \    \"price\": 19.99,\r
+
+    \    \"stockQuantity\": 200,\r
+
+    \    \"category\": \"Clothing\",\r
+
+    \    \"imageUrl\": \"https://example.com/images/tshirt.jpg\",\r
+
+    \    \"active\": true\r
+
+    \  \r
+
+    }"
+order: 1000

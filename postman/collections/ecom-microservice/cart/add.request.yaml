@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:8083/api/cart
+method: POST
+headers:
+  X-User-ID: "5"
+body:
+  type: json
+  content: "{\r
+
+    \    \"productId\":\"4\",\r
+
+    \    \"quantity\": 10\r
+
+    }"
+order: 1000

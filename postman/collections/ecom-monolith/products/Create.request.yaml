@@ -1,0 +1,23 @@
+$kind: http-request
+url: http://localhost:8080/api/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Mechanical Gaming Keyboard\",\r
+
+    \    \"description\": \"RGB backlit mechanical keyboard with programmable keys.\",\r
+
+    \    \"price\": 89.99,\r
+
+    \    \"stockQuantity\": 75,\r
+
+    \    \"category\": \"Electronics\",\r
+
+    \    \"imageUrl\": \"https://example.com/images/keyboard.jpg\",\r
+
+    \    \"active\": true\r
+
+    \  }"
+order: 1000

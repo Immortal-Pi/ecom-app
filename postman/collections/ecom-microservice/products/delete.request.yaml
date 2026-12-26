@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://localhost:8081/api/products/2
+method: DELETE
+order: 4000

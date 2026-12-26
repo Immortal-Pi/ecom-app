@@ -1,0 +1,111 @@
+$kind: http-request
+url: http://localhost:8082/api/users
+method: GET
+body:
+  type: json
+  content: "// {\r
+
+    //     \"firstName\": \"Priya\",\r
+
+    //     \"lastName\": \"Rao\",\r
+
+    //     \"email\": \"priya.rao@example.com\",\r
+
+    //     \"phone\": \"2125550102\",\r
+
+    //     \"address\": {\r
+
+    //       \"street\": \"456 Park Avenue\",\r
+
+    //       \"city\": \"New York\",\r
+
+    //       \"state\": \"NY\",\r
+
+    //       \"country\": \"USA\",\r
+
+    //       \"zipcode\": \"10001\"\r
+
+    //     }\r
+
+    \r
+
+    //   },\r
+
+    //   {\r
+
+    //     \"firstName\": \"John\",\r
+
+    //     \"lastName\": \"Smith\",\r
+
+    //     \"email\": \"john.smith@example.com\",\r
+
+    //     \"phone\": \"3125550103\",\r
+
+    //     \"address\": {\r
+
+    //       \"street\": \"789 Lake Street\",\r
+
+    //       \"city\": \"Chicago\",\r
+
+    //       \"state\": \"IL\",\r
+
+    //       \"country\": \"USA\",\r
+
+    //       \"zipcode\": \"60601\"\r
+
+    //     }\r
+
+    //   },\r
+
+    //   {\r
+
+    //     \"firstName\": \"Emily\",\r
+
+    //     \"lastName\": \"Johnson\",\r
+
+    //     \"email\": \"emily.johnson@example.com\",\r
+
+    //     \"phone\": \"4155550104\",\r
+
+    //     \"address\": {\r
+
+    //       \"street\": \"234 Pine Street\",\r
+
+    //       \"city\": \"San Francisco\",\r
+
+    //       \"state\": \"CA\",\r
+
+    //       \"country\": \"USA\",\r
+
+    //       \"zipcode\": \"94102\"\r
+
+    //     }\r
+
+    //   },\r
+
+    \  {\r
+
+    \    \"firstName\": \"Arjun\",\r
+
+    \    \"lastName\": \"Patel\",\r
+
+    \    \"email\": \"arjun.patel@example.com\",\r
+
+    \    \"phone\": \"4695550105\",\r
+
+    \    \"address\": {\r
+
+    \      \"street\": \"567 Oak Avenue\",\r
+
+    \      \"city\": \"Dallas\",\r
+
+    \      \"state\": \"TX\",\r
+
+    \      \"country\": \"USA\",\r
+
+    \      \"zipcode\": \"75201\"\r
+
+    \    }\r
+
+    \  }"
+order: 1000
